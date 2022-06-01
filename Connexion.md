@@ -3,29 +3,15 @@ Lorsque vous lancez l'application, vous arrivez sur cette page. Il est alors pos
 ![image](https://user-images.githubusercontent.com/62658534/171481110-daf7492a-e14b-4d53-bca9-6a60dbe62050.png)
 
 
-# Visualisation 
+# Inscription
 
-Lorsque vous lancez l'application et que vous êtes connecté, pour accéder aux messages il vous suffit d'appuyer sur le bouton en bas à droite _message_
+Si vous n'avez pas de compte, vous pouvez vous inscrire à partir de l'application mobile.
 
-![image](https://user-images.githubusercontent.com/58843850/171451462-be67342a-1894-40dd-926e-73fc9acd58d8.png)
-
-Vous arriverez alors sur cette page : 
-
-![image](https://user-images.githubusercontent.com/58843850/171451587-39abf437-b50d-448c-88fd-57d2ea01a642.png)
+![image](https://user-images.githubusercontent.com/62658534/171482112-d8a131b7-1e93-4d09-8d8c-b787870ca7cb.png)
 
 
-## Boite envoi
+# Connexion
 
-Pour voir les messages que vous avez envoyé, il vous suffit d'appuyer sur le bouton _Boite d'envoi_ 
+Si vous avez un compte, vous pouvez alors vous connecter.
 
-Vous obtiendrez alors cette page :
-
-![image](https://user-images.githubusercontent.com/58843850/171452209-df2cb260-2951-445e-a916-2b57bae9edcf.png)
-
-## Boite de réception
-
-Pour voir les messages que vous avez reçu, il vous suffit d'appuyer sur le bouton _Boite de réception_
-
-Vous obtiendrez alors cette page :
-
-![image](https://user-images.githubusercontent.com/58843850/171452345-3d786f95-939a-4951-942e-5de16734d875.png)
+![image](https://user-images.githubusercontent.com/62658534/171482169-22247d2a-9cd7-4192-ae1b-1296461398a9.png)
