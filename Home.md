@@ -1,5 +1,5 @@
 # Le secteur d’activité
-Le secteur du marché de l'occasion automobile est en plein essor, il représente 6 016 435 transactions de véhicules d'occasion en France une hausse de 8% en 20212. Les prix des nouvelles voitures étant de plus en plus cher, ils poussent les acheteurs à acheter des véhicules d'occasions à des particuliers ou des professionnels.
+Le secteur du marché de l'occasion automobile est en plein essor, il représente 6 016 435 transactions de véhicules d'occasion en France une hausse de 8% en 2021. Les prix des nouvelles voitures étant de plus en plus cher, ils poussent les acheteurs à acheter des véhicules d'occasions à des particuliers ou des professionnels.
 
 Le numérique dans le secteur du commerce d'occasion apporte plusieurs avantages :
 
